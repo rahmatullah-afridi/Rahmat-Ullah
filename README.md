@@ -1,8 +1,39 @@
-<h1 align="center">Hi 👋, I'm Rahmat Ullah</h1>
-<h3 align="center">Full-Stack Developer | SaaS & System Architect | Agentic AI Enthusiast</h3>
+<!-- TOP BANNER -->
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:22c55e&height=220&section=header&text=Rahmat%20Ullah&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=SaaS%20Architect%20%7C%20AI%20Builder&descAlignY=55&descSize=18"/>
+
+</div>
+
+<!-- TYPING ANIMATION -->
 
 <p align="center">
-🚀 Building <b>Nexora Edu</b> — AI-Powered Intelligent School System 
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=28&duration=3500&pause=800&color=00F7FF&center=true&vCenter=true&width=900&lines=Full-Stack+Developer;Building+Nexora+Edu;SaaS+%26+System+Architect;Agentic+AI+Explorer" />
+</p>
+
+<!-- BUTTONS -->
+
+<div align="center">
+
+<a href="https://linkedin.com/in/rahmatullah-afridi-4b3794349">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:rahmatullah.connect@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://discord.gg/Kc7P7Tq6H">
+  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
+</a>
+
+</div>
+
+<!-- PROFILE VIEWS -->
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Afridi-7&label=Profile%20Views&color=22c55e&style=flat" />
 </p>
 
 ---
@@ -11,99 +42,86 @@
 
 * 🎓 BBA Graduate from Allama Iqbal Open University, Islamabad
 * 🚀 Founder of **Nexora Edu**
-* 🤖 Exploring Agentic AI & intelligent systems
+* 🧠 Exploring Agentic AI & intelligent systems
 * 🏗 Building scalable SaaS platforms
 
 ---
 
 ## 🚀 What I Build
 
-I design and experiment with intelligent systems that combine AI, modern web technologies, and scalable SaaS architectures to solve real-world problems.
+I design and build intelligent platforms that combine **AI, SaaS architecture, and modern web technologies** to solve real-world problems.
 
-My focus is on building systems that integrate automation, reasoning, and practical user-centric solutions.
+My focus is on creating systems that integrate **automation, reasoning, and practical user-driven solutions**.
 
 ---
 
-## 🧠 Current Exploration
+## ⚡ Current Exploration
 
 ⚡ **Agentic AI Systems**
-Exploring AI workflows that can plan, reason, and interact with tools autonomously.
+Designing workflows that can plan, reason, and automate tasks intelligently
 
 ⚡ **Retrieval-Augmented Generation (RAG)**
-Experimenting with integrating LLMs and external knowledge for more accurate and useful responses.
+Combining LLMs with external knowledge for more reliable responses
 
-⚡ **AI + SaaS Integration**
-Building platforms that combine AI capabilities with scalable, real-world applications.
+⚡ **AI + SaaS Systems**
+Building scalable AI-powered applications for real-world use
 
-⚡ **Transformers & Modern AI Systems**
-Understanding attention-based architectures and their role in current AI systems.
+⚡ **Transformers & Modern AI**
+Understanding the foundations behind modern AI systems
 
-⚡ **Multimodal AI (Vision + Language)**
-Exploring how visual data and language models can work together in intelligent applications.
-
-⚡ **Applied AI Systems**
-Focusing on practical use-cases where AI improves decision-making and user experience.
-
----
-
-## ⚡ What I Do
-
-* 🔧 Full-Stack Web Development
-* 🏗 SaaS & System Architecture
-* 🤖 AI Integration & Automation
-* 🎯 Digital Branding & Product Strategy
+⚡ **Multimodal AI**
+Exploring how vision and language can work together
 
 ---
 
 ## 🛠 Tech Stack
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express,mongodb,postgres,git,github" />
-</p>
-
----
-
-## 📊 GitHub Stats
-
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Afridi-7&show_icons=true&theme=tokyonight" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Afridi-7&theme=tokyonight" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express,mongodb,postgres,git,github" />
 </p>
 
 ---
 
 ## 🚀 Featured Project
 
-### 🔥 Nexora Edu 
+### 🔥 Nexora Edu
 
-> AI-Powered Intelligent School System.
+> AI-Powered Intelligent School System
 
-* SaaS-based architecture
+* Multi-tenant SaaS platform
 * AI-powered insights
+* Smart school management
 * Student-first design
 
 ---
 
-## 🌐 Connect With Me
+## 📊 GitHub Stats
 
-<p>
-<a href="https://linkedin.com/in/rahmatullah-afridi-4b3794349"><img src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin" /></a>
-<a href="https://github.com/rahmatullah-afridi"><img src="https://img.shields.io/badge/GitHub-black?logo=github" /></a>
-<a href="https://discord.gg/Kc7P7Tq6H"><img src="https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white" /></a>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Afridi-7&theme=tokyonight" width="60%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Afridi-7&show_icons=true&theme=tokyonight" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Afridi-7&layout=compact&theme=tokyonight" width="48%" />
+</p>
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Afridi-7&theme=github-dark"/>
 </p>
 
 ---
 
 ## 📫 Contact
 
-📧 [rahmatullah.connect@gmail.com](rahmatullah.connect@gmail.com)
+📧 <a href="mailto:rahmatullah.connect@gmail.com">[rahmatullah.connect@gmail.com](mailto:rahmatullah.connect@gmail.com)</a>
 ⏱ Available for queries — usually responds within 24 hours
 
 ---
 
 ## 🔥 Vision
 
-> Building intelligent platforms that transform how students learn and prepare for their future.
+> Building intelligent platforms that transform how students learn and how systems think.
 
 ---
 
